@@ -1,0 +1,21 @@
+info:
+  name: Verify email
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localhost:8080/api/auth/onboarding/verify-email
+  body:
+    type: json
+    data: |-
+      {
+        "token": "CHANGE_ME"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

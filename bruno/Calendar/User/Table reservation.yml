@@ -1,0 +1,27 @@
+info:
+  name: Table reservation
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:8080/api/public/reservations
+  body:
+    type: json
+    data: |2-
+        {
+          "tableId": 3,
+          "guestName": "Jan Kowalski",
+          "guestEmail": "user@example.com",
+          "guestPhone": "+48123456789",
+          "partySize": 3,
+          "startTime": "2026-05-01T18:00:00",
+          "comments": "Window seat preferred"
+        }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

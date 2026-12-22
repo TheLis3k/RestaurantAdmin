@@ -184,6 +184,12 @@ A few non-obvious tradeoffs worth calling out:
     security/                 # JwtFilter, UserPrincipal, SecurityConfig
     entity/                   # JPA entities
     bootstrap/DatabaseSeeder.java
+
+/bruno                        # Bruno API collection (OpenCollection YAML)
+  Calendar/{Admin,User}       # tables + reservations
+  Menu/
+  Session/                    # login, refresh, logout
+  Users/                      # invitations, onboarding, password + email changes
 ```
 
 ---
@@ -209,6 +215,8 @@ Or via Docker:
 ```bash
 docker-compose up --build
 ```
+
+To try the API by hand, open the `bruno/` directory as a collection in [Bruno](https://www.usebruno.com/); requests target `http://localhost:8080`. Passwords and tokens are stored as `CHANGE_ME` placeholders, so fill them in locally (e.g. paste the access token returned by `Login`). Do not commit the real values.
 
 ---
 

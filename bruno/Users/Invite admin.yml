@@ -1,0 +1,23 @@
+info:
+  name: Invite admin
+  type: http
+  seq: 13
+
+http:
+  method: POST
+  url: http://localhost:8080/api/admin/users/invite
+  body:
+    type: json
+    data: |-
+      {
+          "email": "user@example.com"
+      }
+  auth:
+    type: bearer
+    token: CHANGE_ME
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,27 @@
+info:
+  name: Add product
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/api/admin/menu
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Sernik",
+        "description": "Stary",
+        "price": 21.11,
+        "imageUrl": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.E1KukBK0LZaLpkp-DXbnTgHaFj%3Fpid%3DApi&f=1&ipt=4527490cd4f23874b7858dc9c9af9a85ec44eff6967a74c0afe858900101cd3e&ipo=images",
+        "category": "DESERY"
+      }
+  auth:
+    type: bearer
+    token: CHANGE_ME
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

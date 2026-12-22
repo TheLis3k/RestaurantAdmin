@@ -1,0 +1,17 @@
+info:
+  name: Delete table
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: http://localhost:8080/api/admin/tables/1
+  auth:
+    type: bearer
+    token: CHANGE_ME
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

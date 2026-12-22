@@ -1,0 +1,22 @@
+info:
+  name: Reset pass confirm
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: http://localhost:8080/api/auth/reset-password
+  body:
+    type: json
+    data: |-
+      {
+        "token": "CHANGE_ME",
+        "newPassword": "CHANGE_ME"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

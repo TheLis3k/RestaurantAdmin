@@ -1,0 +1,21 @@
+info:
+  name: Reset pass req
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: http://localhost:8080/api/auth/forgot-password
+  body:
+    type: json
+    data: |-
+      {
+        "email": "user@example.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

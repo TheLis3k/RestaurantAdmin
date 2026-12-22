@@ -1,0 +1,19 @@
+info:
+  name: Cancel reservation
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: http://localhost:8080/api/public/reservations/cancel?token=CHANGE_ME
+  params:
+    - name: token
+      value: CHANGE_ME
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
