@@ -1,0 +1,24 @@
+info:
+  name: GetUsers
+  type: http
+  seq: 15
+
+http:
+  method: GET
+  url: http://localhost:8080/api/admin/users?page=0&size=10
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "10"
+      type: query
+  auth:
+    type: bearer
+    token: CHANGE_ME
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

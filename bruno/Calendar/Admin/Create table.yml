@@ -1,0 +1,24 @@
+info:
+  name: Create table
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/api/admin/tables
+  body:
+    type: json
+    data: |2-
+        {
+          "name": "Table A1",
+          "capacity": 1
+        }
+  auth:
+    type: bearer
+    token: CHANGE_ME
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

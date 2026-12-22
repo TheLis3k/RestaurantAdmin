@@ -1,0 +1,22 @@
+info:
+  name: Onboarding
+  type: http
+  seq: 13
+
+http:
+  method: POST
+  url: http://localhost:8080/api/auth/onboarding
+  body:
+    type: json
+    data: |-
+      {
+          "token": "CHANGE_ME",
+          "password": "CHANGE_ME"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

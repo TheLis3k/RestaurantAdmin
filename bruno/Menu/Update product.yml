@@ -1,0 +1,28 @@
+info:
+  name: Update product
+  type: http
+  seq: 13
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/admin/menu/6
+  body:
+    type: json
+    data: |2-
+        {
+          "category": "Pizza",
+          "description": "Klasyczna pizza z pomidorami i mozzarellĄ",
+          "id": 69,
+          "imageUrl": null,
+          "name": "Margheritas",
+          "price": 299.99
+        }
+  auth:
+    type: bearer
+    token: CHANGE_ME
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
